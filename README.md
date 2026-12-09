@@ -113,5 +113,6 @@ The testbench writes waveform data to `comparator.vcd` using `$dumpfile` and `$d
 - `Screenshots/` — screenshots of source code, simulation and waveform evidence.
 
 ## Author
-
-Add your name, registration details (if required by the assignment), department and institution here before submission.
+NITEESH S
+26BEC1308
+B.TECH ECE(CORE)
